@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <div class="continer">
+        <h1 class="game-title"><img src="image/guess.png"> Number Guess Game</h1>
+
+        <!-- Difficulty -->
+        <div class="levals">
+            <p>Select Difficulty</p>
+            <div class="lev-en">
+                <div class="leval-text hard">
+                    <label>
+                    <span> Hard </span>
+                    <input class="radio" type="radio" value="hard" name="leval"><br/>
+                    </label>
+                </div>
+                |
+                <div class="leval-text medium">
+                    <label>
+                    <span> Medium </span>
+                    <input class="radio" type="radio" value="medium" name="leval" checked><br/>
+                </label>
+                </div>
+                |
+                <div class="leval-text easy">
+                    <label>
+                    <span> Easy </span> 
+                    <input class="radio" type="radio" value="easy" name="leval"><br/>
+                </label>
+                </div>
+            </div>
+        </div>
+        <!-- Guess Display -->
+
+        <div class="guess-arry">
+            <p> Your Guess is: </p>
+            <h1 class="guess"></h1>
+        </div>
+
+        <!-- Score Section -->
+        <div class="score-attempt">
+            <div class="score sen">
+                <p class="score-text">SCORE</p>
+                <p class="low">10</p>
+            </div>
+            <div class="attempt-feld sen">
+                <p class="attempt">ATTEMPTS</p>
+                <p class="attempts">0</p>
+            </div>
+            <div class="score sen">
+                <p class="score-text">HIGH SCORE</p>
+                <p class="high">20</p>
+            </div>
+        </div>
+        <!-- crent masseg -->
+         <div class="masseg-congenir">
+            <div>
+                <img src="">
+            </div>
+            <div>
+                <h1 class="masseg"></h1>
+                <p class="smalMasseg"></p>
+            </div>
+         </div>
+        <!-- Input-->
+        <div class="input-fild">
+            <input id="input" type="number" placeholder="Enter nomber">
+            <img class="hint" src="image/hint.png">
+        </div>
+        <!-- button -->
+        <div class="buttons">
+            <button class="button bu">Guess</button>
+            <button class="restart-button bu">restart</button>
+        </div>
+        <!-- Hint -->
+        <div class="masseg-hint">
+            <p class="hentMasseg"></p>
+        </div>
+        <!--<button class="test">test</button>-->
+    </div>
+
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

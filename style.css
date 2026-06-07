@@ -1,0 +1,282 @@
+:root{
+    --rote:#071531;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--rote);
+    padding-top: 15px;
+}
+.continer{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
+.game-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1%;
+    color: white;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.game-title img{
+    width: 30px;
+}
+.levals{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.levals p{
+    color:rgb(212, 209, 209);
+}
+.lev-en{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: 3px;
+}
+.leval-text{
+    margin-top: 4px;
+    font-size: 1.6rem;
+    color: white;
+}
+.lev-en .hard label{
+    display: inline-block;
+    width: 140px;
+    text-align: center;
+    border: 2px red solid;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.lev-en .hard :hover{
+    transform: scale(1.07);
+}
+.lev-en .medium label{
+    display: inline-block;
+    width: 140px;
+    text-align: center;
+    border: 2px rgb(17, 0, 255) solid;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.lev-en .medium :hover{
+    transform: scale(1.07);
+}
+.lev-en .easy label{
+    display: inline-block;
+    width: 140px;
+    text-align: center;
+    border: 2px rgb(0, 255, 26) solid;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.lev-en .easy :hover {
+    transform: scale(1.07);
+}
+.guess-arry{
+    margin-top: 2%;
+    width: 90%;
+    max-width: 500px;
+    background-color: #12203f;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 80px;
+    text-align: center;
+    border: 1px solid rgb(76, 97, 113);
+    color: white;
+    padding: 1%;
+}
+.guess{
+    color: rgb(0, 255, 26);
+}
+.score-attempt{
+    width: 90%;
+    max-width: 700px;
+    margin-top: 1%;
+    background-color: #12203f;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid rgb(76, 97, 113);
+}
+.sen{
+    text-align: center;
+    color: white;
+    font-weight: 900;
+}
+.low{
+    color: rgb(0, 255, 26);
+    font-weight: 400;
+}
+.attempts{
+    color:rgb(17, 0, 255); 
+    font-weight: 400;
+}
+.high{
+    color: red;
+    font-weight: 400;
+}
+.masseg-congenir{
+    margin-top: 1%;
+    
+    background-color: #402a2a;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 80px;
+    text-align: center;
+    color: white;
+    padding: 1.4%;
+    display: flex;
+    display: none;
+
+}
+.masseg-congenir img{
+    margin-right: 10px;
+}
+.red{
+    color: red;
+}
+.gren{
+    color:rgb(17, 0, 255); 
+}
+.input-fild{
+    border: 2px solid rgb(5, 167, 113);
+}
+.input-fild{
+    width: 90%;
+    max-width: 700px;
+    margin-top: 1%;
+    background-color: #12203f;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 45px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid rgb(76, 97, 113);
+    border-radius: 10px;
+}
+#input{
+    outline: none;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    font-size: larger;
+    color: white;
+    font-weight: 900;
+    padding: 2%;
+    text-align: center;
+    border: none;
+}
+.hint{
+    width: 40px;
+}
+.buttons{
+    width: 90%;
+    max-width: 700px;
+    margin-top: 1%;
+    
+    border-radius: 10px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.bu{
+    width: 49%;
+    height: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button{
+    background-color: red;
+    color: white;
+    font-size: 1.3rem;
+    border: none;
+}
+.restart-button{
+    background-color: rgb(8, 0, 255);
+    color: white;
+    font-size: 1.3rem;
+    border: none;
+}
+
+.masseg-hint{
+    width: auto;
+    margin-top: 15px;
+    background-color: #12203f;
+    border: 1px solid transparent;
+    height: auto;
+    border: 1px solid rgb(76, 97, 113);
+    border-radius: 10px;
+    padding: 1%;
+    color: white;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.hentMasseg{
+    text-align: center;
+}
+@media (max-width:650px){
+    .lev-en .hard label{
+        display: flex;
+        width: 80px;
+        height: 35px;
+        align-items: center;
+        justify-content: center;
+    }
+    .lev-en .medium label{
+        display: flex;
+        width: 80px;
+        height: 35px;
+        align-items: center;
+        justify-content: center;
+    }
+    .lev-en .easy label{
+        display: flex;
+        width: 80px;
+        height: 35px;
+        align-items: center;
+        justify-content: center;
+    }
+    .leval-text{
+    font-size: 1rem;
+    font-weight: 600;
+    }
+    .buttons{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 35px;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+    .bu{
+    width: 49%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    }
+}
